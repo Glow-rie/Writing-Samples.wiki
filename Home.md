@@ -1,3 +1,7 @@
+# Table of contents
+1. [my topic title](#-heading-1)
+2. [my topic subtitle](#-this-is-a-long-place-to-whatever) 
+
 Welcome to the Writing-Samples wiki!
 # heading 1
 
@@ -14,7 +18,7 @@ Here is my text.
 
 ## heading 2
 
-### heading 3 
+### this is a long place to whatever 
 [oluwagbounglory@gmail.com](mailto:oluwagbounglory@gmail.com)
 
 #### heading 4
