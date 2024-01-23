@@ -3,9 +3,10 @@
 2. [my topic subtitle](#-this-is-a-long-place-to-whatever) 
 
 Welcome to the Writing-Samples wiki!
-# heading 1
+# Dream week
 
-Here is my text.
+Last week was pretty like this photo
+![](https://github.com/Glow-rie/Writing-Samples/blob/main/IMG_1927.JPG)
 | day | activity | 
 --- | --- 
 | Sunday | went to store, bought fish and eggs, prepped meal for the week | 
@@ -16,7 +17,7 @@ Here is my text.
 | Friday | attended classes, made a quick run to the grocery store |
 | Saturday | cleaned the house, went to the library, linked up with the girls |
 
-[![alt text](20200113_110500.jpg)
+
 
 ## heading 2
    [![Alt text](https://img.youtube.com/vi/zdpBkvnU5Hs/0.jpg)](https://www.youtube.com/watch?v=zdpBkvnU5Hs)
