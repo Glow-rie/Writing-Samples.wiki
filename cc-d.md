@@ -3,6 +3,7 @@ In this article, you will learn how to get started on Capcut.
 Here are the features this guide will cover:
 
 What is Capcut?
+
 How to use Capcut for PC online
 
 ### What is Capcut
@@ -21,6 +22,12 @@ To use Capcut online, you need a browser such as Google Chrome or Microsoft Edge
 4. Select dimensions for the project you want to create.
 You are now in the interface of the online version of Capcut!
 
+### How to import video files
+
+#### prerequisites
+
+#### Steps
+1. Click on "Create new"
  
 
 How to trim and split video clips?
