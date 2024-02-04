@@ -10,10 +10,10 @@ How to import videos?
 
 How to add voiceover to video?
 
-How to add caotion
+How to add captions to video?
 
 ### What is Capcut
-Capcut is a free video editor that allows users to create, edit and enhance videos. It is perfect for creating catching content for platforms like TikTok, Instagram, and YouTube. It also supports direct export to TikTok. 
+Capcut is a free video editor that allows users to create, edit and enhance videos. It is perfect for creating catchy content for platforms like TikTok, Instagram, and YouTube. It also supports direct export to TikTok. 
 
 ### How to use Capcut PC online?
 #### Prerequisites
