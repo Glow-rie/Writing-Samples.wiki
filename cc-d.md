@@ -2,15 +2,15 @@
 In this article, you will learn how to get started on Capcut.
 Here are the features this guide will cover:
 
-1. [What is Capcut?](###-What-is-Capcut-?)
+1. [What is Capcut?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#what-is-capcut)
 
-2. [How to use Capcut for PC online?](###-How-to-use-Capcut-for-PC-online-?)
+2. [How to use Capcut for PC online?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-use-capcut-pc-online)
 
-3. [How to import video?](###-How-to-import-video-?)
+3. [How to import video?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-import-video)
 
-4. [How to add voiceover to video?](###-How-to-add-voiceover-to-video-?)
+4. [How to add voiceover to video?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-add-voice-overs)
 
-5. [How to add captions to video?](###How-to-add-captions-to-video-?)
+5. [How to add captions to video?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-add-text-and-captions)
 
 ### What is Capcut
 Capcut is a free video editor that allows users to create, edit and enhance videos. It is perfect for creating catchy content for platforms like TikTok, Instagram, and YouTube. It also supports direct export to TikTok. 
