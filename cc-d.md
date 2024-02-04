@@ -60,13 +60,10 @@ You need a
 
 #### Steps
 1. Import video
-2. 
+2. Click on "Text"
+3. Select "Auto captions"
 
-How to add music and sound effects?
-
-How to add **filters** and effects?
-
-How to add animations and stickers? 
+ 
  
 ### Summary
 Capcut is a video editor for beginners.
