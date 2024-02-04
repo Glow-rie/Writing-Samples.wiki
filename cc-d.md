@@ -2,15 +2,15 @@
 In this article, you will learn how to get started on Capcut.
 Here are the features this guide will cover:
 
-What is Capcut?
+1. [What is Capcut?](###-What-is-Capcut-?)
 
-How to use Capcut for PC online?
+2. [How to use Capcut for PC online?](###-How-to-use-Capcut-for-PC-online-?)
 
-How to import videos?
+3. [How to import video?](###-How-to-import-video-?)
 
-How to add voiceover to video?
+4. [How to add voiceover to video?](###-How-to-add-voiceover-to-video-?)
 
-How to add captions to video?
+5. [How to add captions to video?](###How-to-add-captions-to-video-?)
 
 ### What is Capcut
 Capcut is a free video editor that allows users to create, edit and enhance videos. It is perfect for creating catchy content for platforms like TikTok, Instagram, and YouTube. It also supports direct export to TikTok. 
@@ -28,10 +28,10 @@ To use Capcut online, you need a browser such as Google Chrome or Microsoft Edge
 4. Select dimensions for the project you want to create.
 You are now in the interface of the online version of Capcut!
 
-### How to import video files
+### How to import video 
 
 #### Prerequisites
-To import videos, you need internet connection and a sample video. 
+To import a video, you need internet connection and a sample video. 
 
 #### Steps
 1. Open the Capcut software 
