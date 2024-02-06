@@ -6,11 +6,11 @@ Here are the features this guide will cover:
 
 2. [How to use Capcut for PC online?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-use-capcut-pc-online)
 
-3. [How to import video?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-import-video)
+3. [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-import-videos)
 
-4. [How to add voiceover to video?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-add-voice-overs)
+4. [How to add voiceover to videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-add-voiceovers-to-videos)
 
-5. [How to add captions to video?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-add-text-and-captions)
+5. [How to add captions to videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-add-captions-to-videos)
 
 ### What is Capcut
 Capcut is a free video editor that allows users to create, edit and enhance videos. It is perfect for creating catchy content for platforms like TikTok, Instagram, and YouTube. It also supports direct export to TikTok. 
@@ -28,7 +28,7 @@ To use Capcut online, you need a browser such as Google Chrome or Microsoft Edge
 4. Select dimensions for the project you want to create.
 You are now in the interface of the online version of Capcut!
 
-### How to import video 
+### How to import videos? 
 
 #### Prerequisites
 To import a video, you need internet connection and a sample video. 
@@ -40,7 +40,7 @@ To import a video, you need internet connection and a sample video.
 4. Select video
 5. Drag video to timeline.            
  
-### How to add voice overs
+### How to add voiceovers to videos?
 
 #### Prerequisites
 To add voiceovers, you need internet connection and a working microphone on your device.
@@ -53,7 +53,7 @@ To add voiceovers, you need internet connection and a working microphone on your
 5. Click on "Record."
 You can now record your voiceover!
 
-### How to add text and captions?
+### How to add captions to videos?
 
 #### Prerequisites
 You need a
