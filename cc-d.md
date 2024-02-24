@@ -10,7 +10,7 @@ Here are the features this guide will cover:
 
 4. [How to add voiceover to videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-add-voiceovers-to-videos)
 
-5. [How to add captions to videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-add-captions-to-videos)
+5. [How to add captions to videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-add-captions-to-videos)
 
 ### What is Capcut
 Capcut is a free video editor that allows users to create, edit and enhance videos. It is perfect for creating engaging content for platforms like TikTok, Instagram, and YouTube. It also supports direct export to TikTok. 
@@ -46,7 +46,7 @@ To import a video, you need internet connection and a sample video.
 To add voiceovers, you need internet connection and a working microphone on your device.
 
 #### Steps
-1. Import video. (Use [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-import-videos) for reference)
+1. Import video. (Use [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-import-videos) for reference)
 2. Right click video on timeline and select "separate audio."
 3. Right click audio on timeline and select "delete audio."
 4. Click on the microphone button.
@@ -60,7 +60,7 @@ You can now record your voiceover!
 You need internet connection amd a sample video.
 
 #### Steps
-1. Import video (Use [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-import-videos) for reference)
+1. Import video (Use [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-import-videos) for reference)
 2. Click on "Captions"
 
 ![](https://github.com/Glow-rie/Writing-Samples/blob/main/2024-02-24%2007_04_49-Greenshot%20captions.png)
