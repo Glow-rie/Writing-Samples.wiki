@@ -62,7 +62,9 @@ You need a
 #### Steps
 1. Import video (Use [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-import-videos) for reference)
 2. Click on "Captions"
+
 ![](https://github.com/Glow-rie/Writing-Samples/blob/main/2024-02-24%2007_04_49-Greenshot%20captions.png)
+
 3. Select "Auto captions"
 
  
