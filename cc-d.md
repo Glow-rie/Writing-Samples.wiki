@@ -50,6 +50,7 @@ To add voiceovers, you need internet connection and a working microphone on your
 2. Right click video on timeline and select "separate audio."
 3. Right click audio on timeline and select "delete audio."
 4. Click on the microphone button.
+![](https://github.com/Glow-rie/Writing-Samples/blob/main/2024-02-24%2006_23_06-Greenshot%20mic%202.png)
 5. Click on "Record."
 You can now record your voiceover!
 
