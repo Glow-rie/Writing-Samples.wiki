@@ -8,7 +8,7 @@ Here are the features this guide will cover:
 
 3. [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-import-videos)
 
-4. [How to add voiceover to videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-add-voiceovers-to-videos)
+4. [How to add voiceover to videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-add-voiceovers-to-videos)
 
 5. [How to add captions to videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-add-captions-to-videos)
 
