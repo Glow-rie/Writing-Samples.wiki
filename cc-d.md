@@ -57,7 +57,7 @@ You can now record your voiceover!
 ### How to add captions to videos?
 
 #### Prerequisites
-You need a
+You need internet connection amd a sample video.
 
 #### Steps
 1. Import video (Use [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-import-videos) for reference)
@@ -68,6 +68,7 @@ You need a
 3. Select "Auto captions"
 4. Choose language
 5. Click "Generate"
+You have just added captions to your video!
 
 
  
