@@ -46,7 +46,7 @@ To import a video, you need internet connection and a sample video.
 To add voiceovers, you need internet connection and a working microphone on your device.
 
 #### Steps
-1. Import video.
+1. Import video. (Use [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-import-videos) for reference)
 2. Right click video on timeline and select "separate audio."
 3. Right click audio on timeline and select "delete audio."
 4. Click on the microphone button.
@@ -60,8 +60,8 @@ You can now record your voiceover!
 You need a
 
 #### Steps
-1. Import video
-2. Click on "Text"
+1. Import video (Use [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-import-videos) for reference)
+2. Click on "Captions"
 3. Select "Auto captions"
 
  
