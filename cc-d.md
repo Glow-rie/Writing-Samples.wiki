@@ -66,6 +66,9 @@ You need a
 ![](https://github.com/Glow-rie/Writing-Samples/blob/main/2024-02-24%2007_04_49-Greenshot%20captions.png)
 
 3. Select "Auto captions"
+4. Choose language
+5. Click "Generate"
+
 
  
  
