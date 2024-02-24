@@ -6,7 +6,7 @@ Here are the features this guide will cover:
 
 2. [How to use Capcut for PC online?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-use-capcut-pc-online)
 
-3. [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-import-videos)
+3. [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-import-videos)
 
 4. [How to add voiceover to videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-add-voiceovers-to-videos)
 
