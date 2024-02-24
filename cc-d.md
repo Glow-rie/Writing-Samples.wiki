@@ -25,7 +25,6 @@ To use Capcut online, you need a browser such as Google Chrome or Microsoft Edge
 1. Open browser.
 2. Click on search bar and enter "Capcut.com"
 3. Click "Open Capcut in your browser"
-4. Select dimensions for the project you want to create.
 You are now in the interface of the online version of Capcut!
 
 ### How to import videos? 
@@ -36,6 +35,7 @@ To import a video, you need internet connection and a sample video.
 #### Steps
 1. Open the Capcut software 
 2. Click on "Create new."
+![](https://github.com/Glow-rie/Writing-Samples/blob/main/20200113_110500.jpg)
 3. Click on "Import"
 4. Select video
 5. Drag video to timeline.            
@@ -47,8 +47,8 @@ To add voiceovers, you need internet connection and a working microphone on your
 
 #### Steps
 1. Import video.
-2. Right click and select "separate audio."
-3. Delete audio.
+2. Right click video on timeline and select "separate audio."
+3. Right click audio on timeline and select "delete audio."
 4. Click on the microphone button.
 5. Click on "Record."
 You can now record your voiceover!
