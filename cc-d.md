@@ -4,7 +4,7 @@ Here are the features this guide will cover:
 
 1. [What is Capcut?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#what-is-capcut)
 
-2. [How to use Capcut for PC online?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-use-capcut-pc-online)
+2. [How to use Capcut for PC online?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-use-capcut-pc-online)
 
 3. [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d/_edit#how-to-import-videos)
 
