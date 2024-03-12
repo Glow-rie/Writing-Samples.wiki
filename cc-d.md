@@ -1,10 +1,10 @@
-# A beginner's guide to using Capcut video editor on PC
-In this article, you will learn how to get started on Capcut.
+# A beginner's guide to using CapCut video editor on PC
+In this article, you will learn how to get started on CapCut.
 Here are the features this guide will cover:
 
-1. [What is Capcut?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#what-is-capcut)
+1. [What is CapCut?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#what-is-capcut)
 
-2. [How to use Capcut for PC online?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-use-capcut-pc-online)
+2. [How to use CapCut for PC online?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-use-capcut-pc-online)
 
 3. [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-import-videos)
 
@@ -12,20 +12,20 @@ Here are the features this guide will cover:
 
 5. [How to add captions to videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-add-captions-to-videos)
 
-### What is Capcut
-Capcut is a free video editor that allows users to create, edit and enhance videos. It's perfect for creating engaging content for platforms like TikTok, Instagram, and YouTube. It also supports direct export to TikTok. 
+### What is CapCut
+CapCut is a free video editing software that allows users to create, edit and enhance videos. It's perfect for creating engaging content for platforms like TikTok, Instagram, and YouTube. It also supports direct export to TikTok. 
 
-### How to use Capcut PC online?
+### How to use CapCut PC online?
 #### Prerequisites
 
-To use Capcut online, you need a browser such as Google Chrome or Microsoft Edge
+To use CapCut online, you need a browser such as Google Chrome or Microsoft Edge
 
 #### Steps
 
 1. Open browser.
-2. Click on search bar and enter "Capcut.com"
-3. Click "Open Capcut in your browser"
-You are now in the interface of the online version of Capcut!
+2. Click on search bar and enter "CapCut.com"
+3. Click "Open CapCut in your browser"
+You are now in the interface of the online version of CapCut!
 
 ### How to import videos? 
 
@@ -33,7 +33,7 @@ You are now in the interface of the online version of Capcut!
 To import a video, you need internet connection and a sample video. 
 
 #### Steps
-1. Open the Capcut software 
+1. Open the CapCut software 
 2. Click on "Create new."
 ![](https://github.com/Glow-rie/Writing-Samples/blob/main/20200113_110500.jpg)
 3. Click on "Import"
@@ -69,8 +69,6 @@ You need internet connection amd a sample video.
 4. Choose language
 5. Click "Generate"
 You have just added captions to your video!
-
-
  
  
 ### Summary
