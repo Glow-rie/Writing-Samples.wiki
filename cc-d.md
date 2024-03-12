@@ -59,6 +59,7 @@ You can now record your voiceover!
 #### Prerequisites
 You need internet connection amd a sample video.
 
+
 #### Steps
 1. Import video (Use [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-import-videos) for reference)
 2. Click on "Captions"
@@ -69,7 +70,14 @@ You need internet connection amd a sample video.
 4. Choose language
 5. Click "Generate"
 You have just added captions to your video!
- 
+
+### How to add transitions to videos?
+
+#### Prerequisites
+ You need two or more videos.
+
+#### Steps
+1. Import videos
  
 ### Summary
 With CapCut, you can easily create shareable, high quality video content with or without prior editing skills. The PC version offers a wide range of features for video editing such as cropping, speed adjustment, color grading, adding voiceovers, music, sound effects. CapCut also supports multiple video formats and resolutions for easy export to compatible devices and platforms. It's intuitive design and comprehensive toolset makes CapCut easy to use for beginners and professionals.
