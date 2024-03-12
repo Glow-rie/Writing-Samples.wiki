@@ -72,8 +72,11 @@ You have just added captions to your video!
  
  
 ### Summary
-CapCut is a versatile video editing software that is suitable for beginners. The PC version offers a wide range of features for video editing such as trimming, color grading, adding voiceovers, music, sound effects. CapCut also supports multiple video formats and resolutions for easy export to compatible devices and platforms. It's intuitive design and comprehensive toolset makes CapCut easy to use for beginners and professionals.
+With CapCut, you can easily create shareable, high quality video content with or without prior editing skills. The PC version offers a wide range of features for video editing such as cropping, speed adjustment, color grading, adding voiceovers, music, sound effects. CapCut also supports multiple video formats and resolutions for easy export to compatible devices and platforms. It's intuitive design and comprehensive toolset makes CapCut easy to use for beginners and professionals.
 
+Got questions?
+Contact
+Need more information? Click [here](https://www.youtube.com/playlist?list=PLFwlslCFx_cMy6WXX_A1poEHEkwkc-5Ma) to watch a full course on editing in CapCut. It's free!
 
 
 
