@@ -34,9 +34,9 @@ To import a video, you need internet connection and a sample video.
 
 #### Steps
 1. Open the CapCut software 
-2. Click on "Create new."
+2. Click on "**Create new**."
 ![](https://github.com/Glow-rie/Writing-Samples/blob/main/20200113_110500.jpg)
-3. Click on "Import"
+3. Click on "**Import**"
 4. Select video
 5. Drag video to timeline.            
  
@@ -51,7 +51,7 @@ To add voiceovers, you need internet connection and a working microphone on your
 3. Right click audio on timeline and select "delete audio."
 4. Click on the microphone button.
 ![](https://github.com/Glow-rie/Writing-Samples/blob/main/2024-02-24%2006_23_06-Greenshot%20mic%202.png)
-5. Click on "Record."
+5. Click on "**Record**."
 You can now record your voiceover!
 
 ### How to add captions to videos?
@@ -62,13 +62,13 @@ You need internet connection amd a sample video.
 
 #### Steps
 1. Import video (Use [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-import-videos) for reference)
-2. Click on "Captions"
+2. Click on "**Captions**"
 
 ![](https://github.com/Glow-rie/Writing-Samples/blob/main/2024-02-24%2007_04_49-Greenshot%20captions.png)
 
-3. Select "Auto captions"
+3. Select "**Auto captions**"
 4. Choose language
-5. Click "Generate"
+5. Click "**Generate**"
 You have just added captions to your video!
 
 ### How to add transitions to videos?
@@ -77,10 +77,13 @@ You have just added captions to your video!
  You need two or more videos.
 
 #### Steps
-1. Import videos
+1. Import videos (Use [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-import-videos) for reference)
+2. Click on the intersection of the clips. A add transition icon will pop up.
+
+3.
  
 ### Summary
-With CapCut, you can easily create shareable, high quality video content with or without prior editing skills. The PC version offers a wide range of features for video editing such as cropping, speed adjustment, color grading, adding voiceovers, music, sound effects. CapCut also supports multiple video formats and resolutions for easy export to compatible devices and platforms. It's intuitive design and comprehensive toolset makes CapCut easy to use for beginners and professionals.
+With CapCut, you can easily create shareable, high quality video content with or without prior editing skills. The PC version offers a wide range of features for video editing such as cropping, speed adjustment, color grading, adding voiceovers, music, sound effects. CapCut also supports multiple video formats and resolutions for easy export to compatible devices and platforms. 
 
 Got questions?
 Contact [oluwagbounglory@gmail.com](mailto:oluwagbounglory@gmail.com)
