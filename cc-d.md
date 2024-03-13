@@ -39,7 +39,7 @@ To import a video, you need internet connection and a sample video.
 ![](https://github.com/Glow-rie/Writing-Samples/blob/main/20200113_110500.jpg)
 3. Click on "**Import**"
 4. Select video
-5. Drag video to timeline.            
+5. Drag and drop video to timeline.            
  
 ### How to add voiceovers to videos?
 
@@ -48,8 +48,8 @@ To add voiceovers, you need internet connection and a working microphone on your
 
 #### Steps
 1. Import video. (Use [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-import-videos) for reference)
-2. Right click video on timeline and select "separate audio."
-3. Right click audio on timeline and select "delete audio."
+2. Right click video on timeline and select "**separate audio**."
+3. Right click audio on timeline and select "**delete audio**."
 4. Click on the microphone button.
 ![](https://github.com/Glow-rie/Writing-Samples/blob/main/2024-02-24%2006_23_06-Greenshot%20mic%202.png)
 5. Click on "**Record**."
