@@ -78,9 +78,11 @@ You have just added captions to your video!
 
 #### Steps
 1. Import videos (Use [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-import-videos) for reference)
-2. Click on the intersection of the clips. A add transition icon will pop up.
+2. Click on the intersection of the clips. An "**Add transition**" icon will pop up.
+![](https://github.com/Glow-rie/Writing-Samples/blob/main/2024-03-13%2010_36_05-Greenshot%20transition.png)
 
-3.
+3. Select your desired transition.
+4. If you have more than one clip, right click on the transition to apply the same transition to all your clips.
  
 ### Summary
 With CapCut, you can easily create shareable, high quality video content with or without prior editing skills. The PC version offers a wide range of features for video editing such as cropping, speed adjustment, color grading, adding voiceovers, music, sound effects. CapCut also supports multiple video formats and resolutions for easy export to compatible devices and platforms. 
