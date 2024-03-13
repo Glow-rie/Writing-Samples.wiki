@@ -14,7 +14,7 @@ Here are the features this guide will cover:
 
 6. [How to add transitions to videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-add-transitions-to-videos)
 ### What is CapCut
-CapCut is a free video editing software that allows users to create, edit and enhance videos. It's perfect for creating engaging content for platforms like TikTok, Instagram, and YouTube. It also supports direct export to TikTok. 
+CapCut is a free video editing software that allows users to create, edit, and enhance videos. It's perfect for creating engaging content for platforms like TikTok, Instagram, and YouTube. It also supports direct export to TikTok. 
 
 ### How to use CapCut PC online?
 #### Prerequisites
@@ -24,14 +24,14 @@ To use CapCut online, you need a browser such as Google Chrome or Microsoft Edge
 #### Steps
 
 1. Open browser.
-2. Click on search bar and enter "CapCut.com"
+2. Click on the search bar and enter "CapCut.com"
 3. Click "Open CapCut in your browser"
 You are now in the interface of the online version of CapCut!
 
 ### How to import videos? 
 
 #### Prerequisites
-To import a video, you need internet connection and a sample video. 
+To import a video, you need an internet connection and a sample video. 
 
 #### Steps
 1. Open the CapCut software 
@@ -39,17 +39,17 @@ To import a video, you need internet connection and a sample video.
 ![](https://github.com/Glow-rie/Writing-Samples/blob/main/20200113_110500.jpg)
 3. Click on "**Import**"
 4. Select video
-5. Drag and drop video to timeline.            
+5. Drag and drop the video to the timeline.            
  
 ### How to add voiceovers to videos?
 
 #### Prerequisites
-To add voiceovers, you need internet connection and a working microphone on your device.
+To add voiceovers, you need an internet connection and a working microphone on your device.
 
 #### Steps
 1. Import video. (Use [How to import videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-import-videos) for reference)
-2. Right click video on timeline and select "**separate audio**."
-3. Right click audio on timeline and select "**delete audio**."
+2. Right-click video on the timeline and select "**separate audio**."
+3. Right-click audio on the timeline and select "**delete audio**."
 4. Click on the microphone button.
 ![](https://github.com/Glow-rie/Writing-Samples/blob/main/2024-02-24%2006_23_06-Greenshot%20mic%202.png)
 5. Click on "**Record**."
@@ -58,7 +58,7 @@ You can now record your voiceover!
 ### How to add captions to videos?
 
 #### Prerequisites
-You need internet connection amd a sample video.
+You need an internet connection and a sample video.
 
 
 #### Steps
@@ -83,10 +83,10 @@ You have just added captions to your video!
 ![](https://github.com/Glow-rie/Writing-Samples/blob/main/2024-03-13%2010_36_05-Greenshot%20transition.png)
 
 3. Select your desired transition.
-4. If you have more than two clips, right click on the transition to apply the same transition to all your clips.
+4. If you have more than two clips, right-click on the transition to apply the same transition to all your clips.
  
 ### Summary
-With CapCut, you can easily create shareable, high quality video content with or without prior editing skills. The PC version offers a wide range of features for video editing such as cropping, speed adjustment, color grading, adding voiceovers, music, sound effects. CapCut also supports multiple video formats and resolutions for easy export to compatible devices and platforms. 
+With CapCut, you can easily create shareable, high-quality video content with or without prior editing skills. The PC version offers a wide range of features for video editing such as cropping, speed adjustment, color grading, adding voiceovers, music, and sound effects. CapCut also supports multiple video formats and resolutions for easy export to compatible devices and platforms. 
 
 Got questions?
 Contact [oluwagbounglory@gmail.com](mailto:oluwagbounglory@gmail.com)
