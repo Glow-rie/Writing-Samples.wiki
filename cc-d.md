@@ -12,7 +12,7 @@ Here are the features this guide will cover:
 
 5. [How to add captions to videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-add-captions-to-videos)
 
-6. [How to add transitions to videos?](
+6. [How to add transitions to videos?](https://github.com/Glow-rie/Writing-Samples/wiki/cc-d#how-to-add-transitions-to-videos)
 ### What is CapCut
 CapCut is a free video editing software that allows users to create, edit and enhance videos. It's perfect for creating engaging content for platforms like TikTok, Instagram, and YouTube. It also supports direct export to TikTok. 
 
