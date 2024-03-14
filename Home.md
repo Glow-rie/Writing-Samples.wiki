@@ -1,3 +1,5 @@
+![](https://github.com/Glow-rie/Writing-Samples/blob/main/sample%20flow%20chart%20pic.png)
+
 # Table of contents
 1. [my topic title](#-heading-1)
 2. [my topic subtitle](#-this-is-a-long-place-to-whatever) 
