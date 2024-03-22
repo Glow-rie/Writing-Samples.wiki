@@ -1,16 +1,16 @@
 # Digital footprint: what you're leaving behind, why it's important, and how to clean it up.
 ![](https://github.com/Glow-rie/Writing-Samples/blob/main/2024-03-22%2015_02_59-Greenshot%20dfp.png)
 
-## What is digital footprint? (introduction) definition and importance
+## What is a digital footprint? (introduction) definition and importance
 Digital Footprint is all the data you leave behind when you use the internet. It's a trail of information that can be traced back to you. Almost every activity you do online is recorded website visits, shared posts, payments made, sent emails and anyone can access it through search engines or advanced software.
 Now let's move on to...
 
 ## ...What you're leaving behind
 There are several types of digital footprints 
 
-**Active digital footprint:** is made up of actions you deliberately take online. Creating profiles/accounts, completing forms online, sharing photos, or posting comments. 
+**Active digital footprints:** is made up of actions you deliberately take online. Activities like creating profiles/accounts, completing forms online, sharing photos, or posting comments. This is a direct reflection of your behaviors, interests and opinions online and 
 
-**Passive digital footprint:** You can contribute to your digital footprint without really knowing that you are doing so. For instance, 
+**Passive digital footprint:** You can contribute to your digital footprint without really knowing that you are doing so.  
 (composed of data/info a user leaves behind unintentionally. websites visits and actions, searches, and online purchases. passive footprints are harder to track and manage. a website might collect more info than expected e.g. your likes comments or shares to profile you as a target for future ads.)
 
 **Online activity footprint:** (search engines and web browsers). Data collected 
