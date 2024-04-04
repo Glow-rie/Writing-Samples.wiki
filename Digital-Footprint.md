@@ -16,11 +16,31 @@ There are several types of digital footprints
 
 **Location data footprint:** This type of footprints are created when mobile applications on your device can access and track your physical location. Social media apps, weather apps, health and fitness apps, and navigation apps need access to your location to provide a personalized user experience. Normally, this isn't a threat, but the possibility that third parties can access this information if not secured properly should be considered.   
 
-**Personal information footprints:** consists of data related to your identity, interests, and preferences available on different platforms online. for example, contact details, photos, friends list, and profile information. Social media largely contributes to this type of footprint because it encourages you to share lots of personal information about yourself.
+**Personal information footprints:** consists of data related to your identity, interests, and preferences available on different platforms online. for example, contact details, photos, friends list, and profile information. Social media largely contributes to this type of footprint because it encourages you to share personal information about yourself.
 
  ## Why are digital footprints important? 
  
+ Your digital footprints creates a reflection of who you are. Things like social media posts, comments, browser history, and online purchases contribute to our online image and reputation. Your digital footprints can be used in the following ways: (leaving too much of a digital footprint makes you more vulnerable to cybercriminals)
+Target advertising:
+Recruiting:
+Data mining:
+Political campaigns:
+Fraud, harassment, and stalking:
 
+(h2) How to clean it up
+Your digital footprint can never be completely erased but it is possible to reduce it. In some cases, some information is held by third parties and can be hidden from you. Also, as long as you still use the internet, you will leave more so here are ways to reduce and minimize your digital footprint. 
+1. Google yourself:
+2. Delete old accounts/posts:
+3. Request removal:  
+4. Use online removal tools:
+5. Clear cookies: 
+6. Avoid oversharing:
+7. Use a VPN:
+8. Use privacy-focused browsers:
+9. Use ad-blocking tools: 
+10. Check privacy policies: 
+11. Use encrypted messaging apps:
+12. Use strong passwords:
 ''''      How your digital footprints are collected and How they are used by companies and organizations.
   
 ## How to clean it up
