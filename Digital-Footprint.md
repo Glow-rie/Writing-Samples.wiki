@@ -8,7 +8,7 @@ Now let's move on to...
 ## ...What you're leaving behind
 There are several types of digital footprints 
 
-**Active digital footprints:** is made up of actions you deliberately take online. Activities like creating profiles/accounts, completing forms online, sharing photos, or posting comments. This is a direct reflection of your behaviors, interests, and opinions online and it can have a direct impact on your digital identity.
+**Active digital footprint:** is made up of actions you deliberately take online. Activities like creating profiles/accounts, completing forms online, sharing photos, or posting comments. This is a direct reflection of your behaviors, interests, and opinions online and it can have a direct impact on your digital identity.
 
 **Passive digital footprint:** are created unintentionally for example data automatically collected by websites or devices connected to the internet, device information, online transactions, and IP addresses. Passive footprints are difficult to manage because they can be collected without your knowledge.   
 
@@ -22,7 +22,7 @@ There are several types of digital footprints
  
  Your digital footprint creates a reflection of who you are. Things like social media posts, comments, browser history, and online purchases contribute to our online image and reputation. It informs others, such as advertisers and potential employers, about your online activities, interests, and possible future interests. A digital footprint is important as it may hold sensitive information regarding your online behavior and can be used in the following ways:
 
-Target advertising:
+Target advertising:  Companies can use your digital footprint to 
 
 Recruiting:
 
@@ -32,8 +32,9 @@ Political campaigns:
 
 Fraud, harassment, and stalking:
 
-(h2) How to clean it up
+## How to clean it up
 Your digital footprint can never be completely erased but it is possible to reduce it. In some cases, some information is held by third parties and can be hidden from you. Also, as long as you still use the internet, you will leave more so here are ways to reduce and minimize your digital footprint. 
+
 Google yourself:
 
 Delete old accounts/posts:
