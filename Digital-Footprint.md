@@ -20,7 +20,7 @@ There are several types of digital footprints
 
  ## Why are digital footprints important? 
  
- Your digital footprints creates a reflection of who you are. Things like social media posts, comments, browser history, and online purchases contribute to our online image and reputation. Your digital footprints can be used in the following ways: (leaving too much of a digital footprint makes you more vulnerable to cybercriminals)
+ Your digital footprint creates a reflection of who you are. Things like social media posts, comments, browser history, and online purchases contribute to our online image and reputation. It informs others, such as advertisers and potential employers, about your online activities, interests, and possible future interests. A digital footprint is important as it may hold sensitive information regarding your online behavior and can be used in the following ways:
 Target advertising:
 Recruiting:
 Data mining:
@@ -44,7 +44,7 @@ Your digital footprint can never be completely erased but it is possible to redu
 ''''      How your digital footprints are collected and How they are used by companies and organizations.
   
 ## How to clean it up
-It's almost impossible to completely delete your digital footprints 
+Erasing your digital footprint entirely is nearly impossible.
 h2.1 Managing browser and search settings, managing location settings, managing personal information settings. 
 
 h2 conclusion 
