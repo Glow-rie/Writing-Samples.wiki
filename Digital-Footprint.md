@@ -22,15 +22,15 @@ There are several types of digital footprints
  
  Your digital footprint creates a reflection of who you are. Things like social media posts, comments, browser history, and online purchases contribute to our online image and reputation. It informs others, such as advertisers and potential employers, about your online activities, interests, and possible future interests. A digital footprint is important as it may hold sensitive information regarding your online behavior and can be used in the following ways:
 
-Target advertising:  Companies can create targeted ads with your digital footprints based on your interests and online behavior. This explains why certain advertisements appear after a web search or a conversation on an unencrypted platform.
+**Target advertising:** Companies can create targeted ads with your digital footprints based on your interests and online behavior. This explains why certain advertisements appear after a web search or a conversation on an unencrypted platform.
 
-Recruiting: Employers can assess your qualifications and suitability for the job with your digital footprints. They can review social media profiles and online portfolios to get an idea of your skills, experience, and personality, which may significantly impact their decision-making process.
+**Recruiting:** Employers can assess your qualifications and suitability for the job with your digital footprints. They can review social media profiles and online portfolios to get an idea of your skills, experience, and personality, which may significantly impact their decision-making process.
 
-Data mining: Your digital footprints can be mined for insights into consumer behavior, preferences, and trends. This data is then analyzed to make business decisions, develop new products and services, and improve marketing campaigns.   
+**Data mining:** Your digital footprints can be mined for insights into consumer behavior, preferences, and trends. This data is then analyzed to make business decisions, develop new products and services, and improve marketing campaigns.   
 
-Fraud and identity theft: Fraudsters can use your personal information online to impersonate you, steal your identity, or gain unauthorized access to your accounts.
+**Fraud and identity theft:** Fraudsters can use your personal information online to impersonate you, steal your identity, or gain unauthorized access to your accounts.
 
-Harassment, and stalking: Cyberbullies and trolls 
+**Harassment and stalking:** Cyberbullies and trolls 
 
 ## How to clean it up
 Your digital footprint can never be completely erased but it is possible to reduce it. In some cases, some information is held by third parties and can be hidden from you. Also, as long as you still use the internet, you will leave more so here are ways to reduce and minimize your digital footprint. 
