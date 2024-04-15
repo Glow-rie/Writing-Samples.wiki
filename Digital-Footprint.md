@@ -36,16 +36,27 @@ There are several types of digital footprints
 Your digital footprint can never be completely erased but it is possible to reduce it. In some cases, some information is held by third parties and can be hidden from you. Also, as long as you still use the internet, you will leave more so here are ways to reduce and minimize your digital footprint. 
 
 **Browse yourself:** Search for your name, email, and other identifying information to see what's available online.
+
 **Request removal:** Identify websites or platforms that have your information, check their removal policies, and request that your information be removed.
+
 **Use online removal tools:** Tools like BrandYourself or Reputation Defender can help you monitor your online presence and identify potential issues. MyPermissions, Abine Blur, or Jumbo can help you remove your personal information from data broker sites, manage social media settings, and delete old accounts that may be vulnerable to data breaches.
-**Delete old accounts and posts:** Regularly review old social media accounts, blogs, and forums and delete any information that no longer represents who you are currently.  
+
+**Delete old accounts and posts:** Regularly review old social media accounts, blogs, and forums and delete any information that no longer represents who you are currently.
+  
 **Avoid oversharing:** Be mindful Be extra careful when sharing personal information like your address, phone number, and birthdate online. Always remember that you may never be able to delete this information so never share more than necessary.
-**Clear cookies:** Browsers store data about your online activities in cookies. clearing your cookies regularly would minimize tracking
+
+**Clear cookies:** Browsers store data about your online activities in cookies. clearing your cookies regularly would minimize tracking.
+
 **Use a VPN:** A Virtual Private Network (VPN) encrypts your internet connection and makes it difficult for others to track your online activity.
-**Use privacy-focused browsers:** Browsers like Firefox and Tor prioritize user privacy by blocking trackers and providing built-in tools for enhanced security.  
+
+**Use privacy-focused browsers:** Browsers like Firefox and Tor prioritize user privacy by blocking trackers and providing built-in tools for enhanced security. 
+ 
 **Use ad-blocking tools:** Ad blockers prevent websites from tracking your online activity and using it for targeted advertising. 
+
 **Check privacy policies:** Read the privacy policies of apps and websites to understand how your data is handled.
+
 **Use encrypted messaging apps:** Apps like Signal and WhatsApp offer end-to-end encryption ensuring your messages remain private.
+
 **Use strong passwords:** Choose strong and unique passwords for each account to prevent hacking. you can also use a password manager to save and generate your passwords securely.
   
 
