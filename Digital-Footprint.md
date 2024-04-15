@@ -60,6 +60,6 @@ Your digital footprint can never be completely erased but it is possible to redu
 **Use strong passwords:** Choose strong and unique passwords for each account to prevent hacking. you can also use a password manager to save and generate your passwords securely.
   
 
-h2 conclusion 
+## Conclusion 
 The internet never forgets, and it seldom forgives so its
  
