@@ -58,11 +58,11 @@ Your digital footprint can never be completely erased but it is possible to redu
 
 **Use encrypted messaging apps:** Apps like Signal and WhatsApp offer end-to-end encryption ensuring your messages remain private.
 
-**Use strong passwords:** Choose strong and unique passwords for each account to prevent hacking. you can also use a password manager to save and generate your passwords securely.
+**Use strong passwords:** Choose strong and unique passwords for each account to prevent hacking. You can also use a password manager to save and generate your passwords securely.
   
 
 ## Conclusion 
-Your Digital footprint can have positive and negative impacts on your life, depending on how carefully you manage it. Remember, the internet never forgets and barely forgives so before you hop on that trend, send out that tweet, or post that video, take a moment to think it through! You can make conscious efforts to build a positive brand online for yourself by sharing posts about professional accomplishments/awards, professional organizations you belong to, volunteer work, and conferences/events you attend. Now that you know all that you know about digital footprints, Go, and be safe : )
+Your Digital footprint can have positive and negative impacts on your life, depending on how carefully you manage it. Remember, the internet never forgets and barely forgives so before you hop on that trend, send out that tweet, or post that video, take a moment to think it through! You can make conscious efforts to build a positive brand online for yourself by sharing posts about professional accomplishments/awards, professional organizations you belong to, volunteer work, and conferences/events you attend. Now that you know all that you know about digital footprints, Go, and be safe :)
 
 FAQ
 What is digital footprint?
