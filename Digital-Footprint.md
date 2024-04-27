@@ -30,7 +30,8 @@ There are several types of digital footprints
 
 **Fraud and identity theft:** Fraudsters can use your personal information online to impersonate you, steal your identity, or gain unauthorized access to your accounts.
 
-**Harassment and stalking:** Cyberbullies and trolls 
+**Harassment and stalking:** Cyberbullies and trolls can gather information from your digital footprints to monitor your online activities, track your location, harass and stalk you and that can put you in dangerous situations.
+
 
 ## How to clean it up
 Your digital footprint can never be completely erased but it is possible to reduce it. In some cases, some information is held by third parties and can be hidden from you. Also, as long as you still use the internet, you will leave more so here are ways to reduce and minimize your digital footprint. 
