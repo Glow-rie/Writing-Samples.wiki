@@ -2,7 +2,7 @@
 ![](https://github.com/Glow-rie/Writing-Samples/blob/main/2024-03-22%2015_02_59-Greenshot%20dfp.png)
 
 ## What is a digital footprint? 
-Digital Footprint is all the data you leave behind when you use the internet. It's a trail of information that can be traced back to you. Almost every activity you do online is recorded website visits, shared posts, payments made, sent emails and anyone can access it through search engines or advanced software.
+Digital Footprint is all the data you leave behind when you use the internet. It's a trail of information that can be traced back to you. Almost every activity you do online is recorded, website visits, shared posts, payments made, and sent emails and anyone can access it through search engines or advanced software.
 Now let's move on to...
 
 ## ...What you're leaving behind
@@ -78,6 +78,6 @@ Can I delete my digital footprint?
 Your digital footprint can never be completely erased but it is possible to reduce it. In some cases, some information is held by third parties and can be hidden from you. 
 
 How can I create a positive digital footprint?
-You can make conscious efforts to build a positive brand online for yourself by sharing posts about professional accomplishments/awards, professional organizations you belong to, volunteer work and conferences/events you attend. 
+You can make conscious efforts to build a positive brand online for yourself by sharing posts about professional accomplishments/awards, professional organizations you belong to, volunteer work, and conferences/events you attend. 
 
  
