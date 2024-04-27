@@ -61,5 +61,16 @@ Your digital footprint can never be completely erased but it is possible to redu
   
 
 ## Conclusion 
-The internet never forgets, and it seldom forgives so its
+Your Digital footprint can have positive and negative impacts on your life, depending on how carefully you manage it. Remember, the internet never forgets and barely forgives so before you hop on that trend, send out that tweet, or post that video, take a moment to think it through! You can make conscious efforts to build a positive brand online for yourself by sharing posts about professional accomplishments/awards, professional organizations you belong to, volunteer work, and conferences/events you attend. Now that you know all that you know about digital footprints, Go, and be safe : )
+FAQ
+What is digital footprint?
+Active digital footprint
+Passive digital footprint
+
+What are the types of digital footprints?
+Can I delete my digital footprint?
+Your digital footprint can never be completely erased but it is possible to reduce it. In some cases, some information are held by third parties and can be hidden from you. 
+How can I create a positive digital footprint?
+You can make conscious efforts to build a positive brand online for yourself by sharing posts about professional accomplishments/awards, professional organizations you belong to, volunteer work and conferences/events you attend. 
+
  
