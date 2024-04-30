@@ -6,6 +6,8 @@ Digital Footprint is all the data you leave behind when you use the internet. It
 Now let's move on to...
 
 ## ...What you're leaving behind
+![](https://github.com/Glow-rie/Writing-Samples/blob/main/Untitled%20Diagram%20DFexamples%201.jpg)
+
 There are several types of digital footprints 
 
 **Active digital footprint:** is made up of actions you deliberately take online. Activities like creating profiles/accounts, completing forms online, sharing photos, or posting comments. This is a direct reflection of your behaviors, interests, and opinions online and it can directly impact your digital identity.
