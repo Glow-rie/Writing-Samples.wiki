@@ -3,6 +3,7 @@ Table of content
 1. Introduction 
 this article takes a brief but deep dive into Cloud Computing on a beginner/intermediate level  
 * Defination of cloud computing, Brief history and evolution, importance and relevance in today's tech landscape. 
+![](https://github.com/Glow-rie/Writing-Samples/blob/main/2.jpg)
 * visual, cloud connected computers, blue and white. 
 Cloud Computing is a cutting-edge technology that enables on-demand access to a shared pool of computing resources including servers, storage, databases, networking, software, analytics, and processing power over the internet (cloud) on a pay-as-you-go basis. 
 
