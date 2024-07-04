@@ -1,5 +1,5 @@
-A beginner's guide to cloud computing.
-Outline...
+# A beginner's guide to cloud computing.
+Table of content
 1. Introduction 
 this article takes a brief but deep dive into Cloud Computing on a beginner/intermediate level  
 * Defination of cloud computing, Brief history and evolution, importance and relevance in today's tech landscape. 
