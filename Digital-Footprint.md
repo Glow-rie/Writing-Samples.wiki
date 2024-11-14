@@ -1,4 +1,4 @@
-# Digital footprint: what you're leaving behind, why it's important, and how to clean it up.
+# Digital footprint: What you're leaving behind, why it's important, and how to clean it up.
 ![](https://github.com/Glow-rie/Writing-Samples/blob/main/2024-03-22%2015_02_59-Greenshot%20dfp.png)
 
 ## What is a digital footprint? 
