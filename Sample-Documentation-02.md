@@ -80,6 +80,8 @@ I. Data security protocols:
 II. Compliance training:
     - Provide training on compliance requirements and regulations relevant to remote work
 
+![](https://github.com/Glow-rie/Writing-Samples/blob/main/Blue%20Simple%20Effective%20Communication%20Infographic%20(3).jpg)
+
 ## ![](https://github.com/Glow-rie/Writing-Samples/blob/main/3069182_device_business_computer_technology_office_icon%20(1).png)  Technology and Tools
 
 I. Video conferencing tools:
