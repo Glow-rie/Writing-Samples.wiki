@@ -59,6 +59,8 @@ Assigned to provide guidance and prompt peer support.
 - [ ] Virtual team-building activities:
     - Organize virtual team-building activities to foster connection and collaboration
 
+![](https://github.com/Glow-rie/Writing-Samples/blob/main/Blue%20Simple%20Effective%20Communication%20Infographic.jpg)
+
 ### 3️⃣ Ongoing Support and Feedback
 
 1. Regular feedback sessions:
