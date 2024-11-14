@@ -42,6 +42,7 @@ Assigned to provide guidance and prompt peer support.
 - [ ] Set up remote access to company's systems and tools
 - [ ] Assign a remote mentor.
 
+
 ### 2️⃣ Onboarding (First Week)
 
 - [ ]  Virtual orientation session:
@@ -74,7 +75,7 @@ I. Data security protocols:
 II. Compliance training:
     - Provide training on compliance requirements and regulations relevant to remote work
 
-## ![](https://github.com/Glow-rie/Writing-Samples/blob/main/3069182_device_business_computer_technology_office_icon%20(1).png) Technology and Tools
+## ![](https://github.com/Glow-rie/Writing-Samples/blob/main/3069182_device_business_computer_technology_office_icon%20(1).png)  Technology and Tools
 
 I. Video conferencing tools:
     - Use tools like Zoom, Google Meet, or Skype for virtual meetings and training sessions
