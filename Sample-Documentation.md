@@ -97,7 +97,7 @@ Need more information? Click [here](https://www.youtube.com/playlist?list=PLFwls
 
 Here's a sample disclaimer for the CapCut user guide:
 
-"Copyright and Intellectual Property Disclaimer
+###Copyright and Intellectual Property Disclaimer
 
 This CapCut user guide is a hypothetical example created for educational and demonstration purposes only. It is not an official guide endorsed or sponsored by Bytedance, the developer of CapCut.
 
