@@ -11,7 +11,7 @@ This Standard Operating Procedure (SOP) outlines the steps for onboarding remote
 
 As Blackcess continues to grow and expand its remote workforce, it is essential to have a standardized onboarding process in place. This Standard Operating Procedure (SOP) document is designed to offer a straightforward and detailed guide for onboarding remote employees, providing them with all the essential tools, resources, and support needed for success in their positions.
 
-## 🔎 Scope
+## ![](https://github.com/Glow-rie/Writing-Samples/blob/main/3687830_adventure_binoculars_military_optical_scope_icon%20(1).png) Scope
 
 This SOP applies to all remote employees hired by Blackcess, including full-time, part-time, and contract workers. This document outlines the onboarding process for remote employees, from the initial hire to the completion of the onboarding program.
 
