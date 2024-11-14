@@ -30,7 +30,7 @@ Provision, setting up, and configuring the essential hardware, software, and acc
 * ### Remote Mentor: 
 Assigned to provide guidance and prompt peer support.
 
-## 🚀 Onboarding Process Overview
+## ![](https://github.com/Glow-rie/Writing-Samples/blob/main/2362211_aim_goal_mission_object_objective_icon.png) Onboarding Process Overview
 
 ### 1️⃣ Pre-Onboarding (Before First Day)
 
