@@ -15,7 +15,7 @@ As Blackcess continues to grow and expand its remote workforce, it is essential 
 
 This SOP applies to all remote employees hired by Blackcess, including full-time, part-time, and contract workers. This document outlines the onboarding process for remote employees, from the initial hire to the completion of the onboarding program.
 
-## 🎯 Purpose
+## ![](https://github.com/Glow-rie/Writing-Samples/blob/main/1622826_aim_arrow_bullseye_purpose_strategy_icon.png) Purpose
 
 As aforementioned, the purpose of this SOP is to provide a standardized and efficient onboarding process for remote employees, ensuring they are properly equipped, trained, and supported to perform their job duties effectively and contribute to our success here at Blackcess.
 
