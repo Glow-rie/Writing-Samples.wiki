@@ -63,11 +63,11 @@ Assigned to provide guidance and prompt peer support.
 
 ### 3️⃣ Ongoing Support and Feedback
 
-1. Regular feedback sessions:
+- [ ] Regular feedback sessions:
     - Schedule regular virtual meetings to discuss remote worker's performance and feedback
-2. Continuous training and development:
+- [ ] Continuous training and development:
     - Provide ongoing training and development opportunities to support remote worker's growth and success
-3. Virtual social events:
+- [ ] Virtual social events:
     - Organize virtual social events to foster connection and community among remote workers
 
 
@@ -75,6 +75,7 @@ Assigned to provide guidance and prompt peer support.
 
 I. Data security protocols:
     - Ensure remote workers understand and follow data security protocols
+
 II. Compliance training:
     - Provide training on compliance requirements and regulations relevant to remote work
 
