@@ -1,11 +1,10 @@
-# Onboarding Remote Employees: Standard Operating Procedure
-
 ##### Confidentiality and Intellectual Property Disclaimer
 
 The Standard Operating Procedure (SOP) document for 'Blackcess' included in this portfolio is a hypothetical example created for educational and demonstration purposes only. It is not an actual SOP used by 'Blackcess' or any other company.
 All trademarks, logos, and brand names used in this sample document are the property of their respective owners. This document does not imply any affiliation, sponsorship, or endorsement by 'Blackcess' or any other company.
 This SOP document is for portfolio purposes only and should not be used for any other purpose.
 
+# Onboarding Remote Employees: Standard Operating Procedure
 
 ![](https://github.com/Glow-rie/Writing-Samples/blob/main/chris-montgomery-smgTvepind4-unsplash.jpg) 
 
