@@ -39,9 +39,10 @@ Assigned to provide guidance and prompt peer support.
     - Onboarding schedule and agenda
     - Necessary paperwork and documentation
     - Instructions for setting up remote workspace
-- [ ] Set up remote access to company's systems and tools
+- [ ] Set up remote access to the company's systems and tools
 - [ ] Assign a remote mentor.
 
+![](https://github.com/Glow-rie/Writing-Samples/blob/main/Blue%20Simple%20Effective%20Communication%20Infographic%20(1)%20UPL.png)
 
 ### 2️⃣ Onboarding (First Week)
 
