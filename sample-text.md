@@ -1,10 +1,4 @@
-Student’s Name 
-
-Professor’s Name 
-
-Course Number 
-
-Date               
+               
 
    Social Media as a Technological Advancement and Its Impact on Society                             
 
