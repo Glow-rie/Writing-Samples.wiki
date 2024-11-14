@@ -93,5 +93,15 @@ Contact [oluwagbounglory@gmail.com](mailto:oluwagbounglory@gmail.com)
 
 Need more information? Click [here](https://www.youtube.com/playlist?list=PLFwlslCFx_cMy6WXX_A1poEHEkwkc-5Ma) to watch a full course on editing in CapCut. It's free!
 
+Here's a sample disclaimer for the CapCut user guide:
 
+"Copyright and Intellectual Property Disclaimer
+
+This CapCut user guide is a hypothetical example created for educational and demonstration purposes only. It is not an official guide endorsed or sponsored by Bytedance, the developer of CapCut.
+
+All trademarks, logos, and brand names used in this guide are the property of their respective owners. This document does not imply any affiliation, sponsorship, or endorsement by Bytedance or any other company.
+
+This user guide is for portfolio purposes only.
+
+Note: This guide is based on a specific version of CapCut and may not reflect the current version or any future updates.
 
