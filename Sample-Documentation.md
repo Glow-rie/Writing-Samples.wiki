@@ -1,4 +1,6 @@
 # A beginner's guide to using CapCut video editor on PC
+![](https://github.com/Glow-rie/Writing-Samples/blob/main/OIP%20cc%20logo.jpeg)
+
 In this article, you will learn how to get started on CapCut.
 Here are the features this guide will cover:
 
