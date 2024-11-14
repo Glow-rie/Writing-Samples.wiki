@@ -70,6 +70,7 @@ Assigned to provide guidance and prompt peer support.
 - [ ] Virtual social events:
     - Organize virtual social events to foster connection and community among remote workers
 
+![](https://github.com/Glow-rie/Writing-Samples/blob/main/Blue%20Simple%20Effective%20Communication%20Infographic%20(2).jpg)
 
 ### 4️⃣ Security and Compliance
 
