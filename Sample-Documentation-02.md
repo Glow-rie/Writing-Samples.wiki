@@ -19,7 +19,7 @@ This SOP applies to all remote employees hired by Blackcess, including full-time
 
 As aforementioned, the purpose of this SOP is to provide a standardized and efficient onboarding process for remote employees, ensuring they are properly equipped, trained, and supported to perform their job duties effectively and contribute to our success here at Blackcess.
 
-## 👥 Responsibilities 
+## ![](https://github.com/Glow-rie/Writing-Samples/blob/main/9118287_people_group_icon.png) Responsibilities 
 
 * ### HR Manager: 
 Manage the onboarding process thoroughly, ensuring seamless coordination among all stakeholders involved.
